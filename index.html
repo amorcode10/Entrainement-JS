@@ -1,17 +1,35 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 
 <head>
-    <meta charset="UTF-8" />
-    <title>Ma première page JS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma carte de présentation</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <h1 id="title">Bonjour</h1>
 
-    <script>
-        console.log('Le JavaScript fonctionne !'); // Affiche le message dans la console
-    </script>
+    <div class="card">
+
+        <h2 id="name"></h2>
+
+        <p id="description"></p>
+
+        <p id="status"></p>
+
+        <h3>Mes loisirs :</h3>
+
+        <ul id="hobbies"></ul>
+
+        <button id="theme-button">Changer de thème</button>
+
+        <button id="age-button">Augmenter mon âge</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
 </body>
 
 </html>

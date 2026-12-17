@@ -1,0 +1,77 @@
+/* STYLE GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* CARTE */
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* TITRES */
+
+.card h2 {
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin: 20px 0 10px;
+}
+
+/* DESCRIPTION */
+
+.card p {
+    margin-bottom: 10px;
+}
+
+/* LISTE */
+
+.card ul {
+    list-style-position: inside;
+    margin-bottom: 20px;
+}
+
+/* BOUTONS */
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #333333;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555555;
+}
+
+/* THEME SOMBRE */
+
+.card--dark {
+    background-color: #222222;
+    color: white;
+}
+
+.card--dark h2 {
+    color: white;
+}
